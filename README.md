@@ -4,7 +4,8 @@
 *A comic workspace for creators, translators and small studios. Free for everyone.*
 
 [Unduh / Download](https://github.com/clownface471/komaya-releases/releases/latest) ·
-[Dukung Komaya / Support Komaya](#dukung-komaya) · [EULA](EULA.md) · [English](#english)
+[Halaman Komaya / Komaya page](https://myu-porto.mufuyumoku.workers.dev/komaya/) ·
+[EULA](EULA.md) · [English](#english)
 
 ![Beranda Komaya](screenshots/beranda.png)
 
@@ -98,17 +99,6 @@ berbeda, jangan jalankan berkasnya dan hubungi pyonkuro.studio@gmail.com.
 Halaman komik di tangkapan layar: [Pepper&Carrot](https://www.peppercarrot.com) episode 6 oleh
 David Revoy, lisensi CC BY 4.0.
 
-## Dukung Komaya
-
-Komaya gratis dan akan tetap gratis. Kalau Komaya membantumu, kamu bisa mendukung
-pengembangannya dengan donasi. Donasi bersifat sukarela dan tidak membuka fitur apa pun: semua
-orang mendapat Komaya yang sama.
-
-*Komaya is free and will stay free. If it helps you, you can support its development with a
-donation. Donations are voluntary and unlock nothing: everyone gets the same Komaya.*
-
-**Link donasi segera menyusul. / Donation link coming soon.**
-
 ---
 
 ## English
@@ -189,5 +179,3 @@ differs, do not run the file and contact pyonkuro.studio@gmail.com.
 
 Comic pages in the screenshots: [Pepper&Carrot](https://www.peppercarrot.com) episode 6 by David
 Revoy, CC BY 4.0.
-
-To support Komaya, see [Dukung Komaya / Support Komaya](#dukung-komaya) above.
